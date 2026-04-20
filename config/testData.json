@@ -1,0 +1,14 @@
+{
+  "baseUrl": "https://qa.worldatwork.org",
+
+  "login": {
+    "username": "vsiva@worldatwork.org",
+    "password": "Admin@123"
+  },
+
+  "pages": {
+  
+   "login": "/login",
+    "courses": "/courses"
+  }
+}
